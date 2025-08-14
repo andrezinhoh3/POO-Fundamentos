@@ -37,23 +37,74 @@ public class Main {
 //        carro2.descricao = "Carro 1.0, 4 portas, Ar e travas eletricas, Alcool, direcao eletrica";
 //        carro2.mostrarInformacoes();
 
-        // Atividade Musica
-        Musica minhaMusica = new Musica();
-        minhaMusica.titulo = "Bohemian Rhapsody";
-        minhaMusica.artista = "Queen";
-        minhaMusica.duracaoEmSegundos = 355;
-        System.out.println("Tocando agora: " + minhaMusica.titulo);
-        System.out.println("Artista: " + minhaMusica.artista);
+//        // Atividade Musica
+//        Musica minhaMusica = new Musica();
+//        minhaMusica.titulo = "Bohemian Rhapsody";
+//        minhaMusica.artista = "Queen";
+//        minhaMusica.duracaoEmSegundos = 355;
+//        System.out.println("Tocando agora: " + minhaMusica.titulo);
+//        System.out.println("Artista: " + minhaMusica.artista);
+//
+//        // Aluno
+//        Aluno aluno1 = new Aluno();
+//        aluno1.nome = "Carlos";
+//        aluno1.nota = 8.5;
+//        aluno1.verificarStatus();
+//
+//        Aluno aluno2 = new Aluno();
+//        aluno2.nome = "Ana";
+//        aluno2.nota = 6.0;
+//        aluno2.verificarStatus();
 
-        // Aluno
-        Aluno aluno1 = new Aluno();
-        aluno1.nome = "Carlos";
-        aluno1.nota = 8.5;
-        aluno1.verificarStatus();
+        // Conta Bancaria
+//        ContaBancaria minhaConta = new ContaBancaria();
+//        minhaConta.titular = "Juliana";
+//        minhaConta.saldo = 1000.0;
+//
+//        minhaConta.depositar(500.0);
+//        System.out.println("Novo saldo: " + minhaConta.saldo);
+//
+//        minhaConta.sacar(200.0);
+//        System.out.println("Saldo após saque: " + minhaConta.saldo);
+//
+//        minhaConta.sacar(1500.0);
+//        System.out.println("Saldo final: " + minhaConta.saldo);
 
-        Aluno aluno2 = new Aluno();
-        aluno2.nome = "Ana";
-        aluno2.nota = 6.0;
-        aluno2.verificarStatus();
+        // Produtos
+//        Produtos notebook = new Produtos();
+//        notebook.nome = "Notebook Gamer";
+//        notebook.preco = 4500.00;
+//        notebook.estoque = 10;
+//
+//        notebook.adicionarEstoque(5);
+//        System.out.println("Estoque atual: " + notebook.estoque);
+//
+//        notebook.realizarVenda(8);
+//        System.out.println("Estoque após venda: " + notebook.estoque);
+//
+//
+//        notebook.realizarVenda(10);
+//
+//
+//        notebook.nome = "Macbook";
+//        notebook.preco = 7000.99;
+//        notebook.estoque = 4;
+
+        PersonagemJogo heroi = new PersonagemJogo();
+        heroi.nome = "Aragorn";
+        heroi.nivel = 5;
+        heroi.pontosDeVida = 100;
+
+        heroi.exibirStatus();
+
+        heroi.receberDano(25);
+        heroi.subirDeNivel();
+
+        System.out.println("Após a batalha");
+        heroi.exibirStatus();
+
+
+
+
     }
 }

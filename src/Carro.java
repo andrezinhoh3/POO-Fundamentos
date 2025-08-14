@@ -7,6 +7,7 @@ public class Carro {
     public String modelo;
     public int ano;
 
+    //3. Metodo
     public void mostrarInformacoes() {
         System.out.println("Marca: " + marca);
         System.out.println("Modelo: " + modelo);
