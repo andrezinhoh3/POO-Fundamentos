@@ -7,6 +7,7 @@ public class PersonagemJogo {
 
     // 2. Metodos
     public void receberDano(int dano) {
+
         pontosDeVida -= dano;
     }
 
