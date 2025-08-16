@@ -4,7 +4,19 @@ public class ContaBancaria {
 
     //2. Atribuito
     public String titular;
-    public double saldo;
+    // ENCAPSULAMENTO
+    private double saldo;
+
+    // GETT
+    public double getSaldo() {
+        return saldo;
+    }
+
+    // METODO CONSTRUTOR
+    public ContaBancaria(String titular, double saldo) {
+        this.titular = titular;
+        this.saldo = saldo;
+    }
 
     //3. Metodo
     public void depositar(double valor) {

@@ -6,13 +6,13 @@ public class Main {
         // Produto - tamanho, preco, cor, unidade, marca, nome
 
         // Criando Produtos
-        // TIPO NOME = new TIPO();
+//         TIPO NOME = new TIPO();
 //        Produto prod1 = new Produto();
-//        //              Instanciar a Classe
+        //              Instanciar a Classe
 //        prod1.nome = "Monitor";
 //        prod1.preco = 850.00;
 //        prod1.marca = "Dell";
-//
+///
 //        prod1.mostrarInformacoes();
 //
 //        Produto prod2 = new Produto();
@@ -76,7 +76,7 @@ public class Main {
         // Conta Bancaria
 //        ContaBancaria minhaConta = new ContaBancaria();
 //        minhaConta.titular = "Juliana";
-//        minhaConta.saldo = 1000.0;
+//        minhaConta.getSaldo() = 1000.0;
 //
 //        minhaConta.depositar(500.0);
 //        System.out.println("Novo saldo: " + minhaConta.saldo);
@@ -86,6 +86,11 @@ public class Main {
 //
 //        minhaConta.sacar(1500.0);
 //        System.out.println("Saldo final: " + minhaConta.saldo);
+
+        // USANDO CONSTRUTOR E ENCAPSULAMENTO
+//        ContaBancaria minhaConta = new ContaBancaria("Juliana",1000.0);
+//        minhaConta.depositar(500);
+//        System.out.println("Saldo atual: " + minhaConta.getSaldo());
 
         // Produtos
 //        Produtos notebook = new Produtos();
@@ -107,6 +112,14 @@ public class Main {
 //        notebook.preco = 7000.99;
 //        notebook.estoque = 4;
 
+        // USANDO CONSTRUTOR E ENCAPSULAMENTO
+//        Produtos prod1 = new Produtos("Notebook gamer", 4500.0, 10);
+//        System.out.println("Preco inicial: " + prod1.getPreco());
+//        prod1.setPreco(-100);
+//        prod1.setPreco(4000.0);
+//        System.out.println("Novo preco: " + prod1.getPreco());
+
+        // PERSONAGEM JOGO
 //        PersonagemJogo heroi = new PersonagemJogo();
 //        heroi.nome = "Aragorn";
 //        heroi.nivel = 5;
@@ -119,6 +132,20 @@ public class Main {
 //
 //        System.out.println("Após a batalha");
 //        heroi.exibirStatus();
+
+        // USANDO CONSTRUTOR E ENCAPSULAMENTO
+//        PersonagemJogo heroi = new PersonagemJogo("Aragorn", 5, 100);
+//        heroi.exibirStatus();
+//
+//        heroi.receberDano(30);
+//        System.out.println("PV apos dano: " + heroi.getPontosDeVida());
+//
+//        heroi.receberDano(80);
+//        System.out.println("PV apos dano: " + heroi.getPontosDeVida());
+
+        // HERANCA
+        Pessoa pessoa1 = new Pessoa();
+        pessoa1.
 
 
 

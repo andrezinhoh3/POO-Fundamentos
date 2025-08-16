@@ -5,6 +5,8 @@ public class Produto {
     // 1. Atributo
     // public TIPO NOME;
     // nome, tamanho, preco, cor, unidade, marca
+
+    // PRIVATE SO A CLASSE MAE PODE ACESSAR!!
     private String nome;
     private double tamanho;
     private double preco;
