@@ -14,6 +14,7 @@ public class PersonagemJogo {
 
     // GETT - PEGAR
     public String getNome() {
+
         return nome;
     }
 

@@ -144,11 +144,37 @@ public class Main {
 //        System.out.println("PV apos dano: " + heroi.getPontosDeVida());
 
         // HERANCA
-        Pessoa pessoa1 = new Pessoa();
-        pessoa1.
+        // Uma clase pode herdar atributos/metodos de outra
+//        private - pertence somente a classe
+//        public - acessivel a qualquer um
+//        protected - acessivel a classe e aos filhos
 
+        // Pessoa e Atleta
+//        Atleta jogador = new Atleta("André", "Futebol");
+//        System.out.println("Nome: " + jogador.getNome()); // Herdado de Pessoa
+//        System.out.println("Esporte: " + jogador.getEsporte()); //
 
+        // Veiculo
+//        Carros primeiroCarro = new Carros("Gol", 2);
+//        Bicicleta primeiraBicicleta = new Bicicleta("Galo", 6);
+//
+//        System.out.println("Carro: " + primeiroCarro.getMarca() + " com " + primeiroCarro.getNumeroDePortas() + " Portas. ");
+//        System.out.println("Bicicleta: " + primeiraBicicleta.getMarca() + " com " + primeiraBicicleta.getNumeroDeMarcha() + " Marchas.");
 
+        //Funcionario e Gerentes
+//        Gerente chefe = new Gerente("Roberto",9500.0, "Vendas");
+//        System.out.println("Nome: " + chefe.getNome());
+//        System.out.println("Salario: " + chefe.getSalario());
+//        System.out.println("Departamento: " + chefe.getDepartamento());
+
+        // Produto e Livros
+//           Livro meuLivro = new Livro("Pais das maravilhas", 29.50, "larissa");
+//           meuLivro.exbirDetalhes();
+
+        // ABSTRACAO
+        // Focar no que faz e nao no como faz
+        // -- INTERFACE
+        
 
     }
 }

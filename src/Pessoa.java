@@ -1,5 +1,14 @@
 public class Pessoa {
+    // Atribuitos
     public String nome;
-    public String telefone;
-    public String email;
+
+    // Construtor
+    public Pessoa(String nome) {
+        this.nome = nome;
+    }
+
+    // Metodos
+    public String getNome() {
+        return nome;
+    }
 }
