@@ -174,7 +174,7 @@ public class Main {
         // ABSTRACAO
         // Focar no que faz e nao no como faz
         // -- INTERFACE
-        
+        // Separ as coisas, para evitar de mexer em uma classe e ter que mexer em outra
 
     }
 }
